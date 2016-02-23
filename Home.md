@@ -8,6 +8,11 @@ The rest is just javascript with php...
 The good news that the my test was successful, so its worth to make it publicly available.
 I need actually many reviews since this is code is not from a real developer :-)
 
+Screenshots
+
+***
+
+
 Installation Guide
 
 ***
