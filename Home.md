@@ -8,11 +8,6 @@ The rest is just javascript with php...
 The good news that the my test was successful, so its worth to make it publicly available.
 I need actually many reviews since this is code is not from a real developer :-)
 
-Screenshots
-
-***
-
-
 Installation Guide
 
 ***
@@ -26,8 +21,12 @@ Installation Guide
 3. Configure Palo Alto Firewall for Netflow. Currently only one device can be used.
 4. Start the netflow_collector.pl
 5. Copy the files (see below) into your DocumentRoot Folder of your Apache webserver.
+   - for Clean JQuery Date and Time Picker from here:
+     [Clean-jQuery-Date-Time-Picker-Plugin](http://www.jqueryscript.net/time-clock/Clean-jQuery-Date-Time-Picker-Plugin-datetimepicker.html)
+   - for Fusion Chart from here:
+     [Fusion Chart](http://www.fusioncharts.com/download/)
 
-Example on my test:
+For Example on my test the DocumentRoot from apache was /var/www/phpmysql:
 `````
 $ less /etc/apache2/sites-enabled/000-default.conf
 ...
