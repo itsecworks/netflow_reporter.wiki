@@ -1,4 +1,6 @@
 Welcome to the netflow_reporter wiki!
+***
+
 This is an experiment ONLY of creating netflow reports with jquery and sql database.
 The netflow exporter was a Palo Alto Firewall with Netflow Version 9
 the netflow collector was a simple perl script.
@@ -7,10 +9,11 @@ The good news that the my test was successful, so its worth to make it publicly 
 I need actually many reviews since this is code is not from a real developer :-)
 
 Installation Guide
--------------------
+
+***
 
 1. Install apache, php, mysql
-   mysql username and password must be changed!
+   - mysql username and password must be changed!
 2. Install perl with modules:
    - Net::Flow
    - IO::Socket::INET
@@ -20,6 +23,7 @@ Installation Guide
 5. Copy the files (see below) into your DocumentRoot Folder of your Apache webserver.
 
 Example on my test:
+`````
 $ less /etc/apache2/sites-enabled/000-default.conf
 ...
 <VirtualHost *:8081>
@@ -27,8 +31,11 @@ $ less /etc/apache2/sites-enabled/000-default.conf
 
         ServerAdmin webmaster2@localhost
         DocumentRoot /var/www/phpmysql
-..
+...
+`````
+File list on webserver:
 
+`````
 $ ls -latR /var/www/phpmysql/netflow_reporter/
 /var/www/phpmysql/netflow_reporter/:
 total 24
@@ -63,3 +70,4 @@ total 28
 drwxr-xr-x 4 root root  4096 Feb 23 22:17 ..
 drwxr-xr-x 2 root root  4096 Feb 23 15:57 .
 -rw-r--r-- 1 root root 18420 Feb 23 15:36 jquery.datetimepicker.css
+`````
